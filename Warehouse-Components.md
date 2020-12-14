@@ -45,3 +45,19 @@ handleChange(e) {
     this.setState({ value: e.target.value });
 }
 ```
+
+The Redux method keeps a track of the components that are being loaded in the API call and then they are also in a global state, thanks to the redux properties.
+```javascript
+const mapStateToProps = (state) => {
+    return {
+        components: state.components
+    }
+}
+const mapDispatchToProps = (dispatch) => {
+    return {
+        loadComponents: (components) => { dispatch(loadComponents(components)) }
+    }
+}
+
+export default connect(mapStateToProps, mapDispatchToProps)(WarehouseComponents);
+```
