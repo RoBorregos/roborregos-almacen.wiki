@@ -84,7 +84,7 @@ This method works when the user clicks the button in the modal to return the com
 ```javascript
 returnComponents();
 ```
-
+Redux method to keep a track of the cart modal content, since there can be done any reservation of the selection cart modal inside the profile page.
 ```javascript
 const mapStateToProps = (state) => {
     return { 
