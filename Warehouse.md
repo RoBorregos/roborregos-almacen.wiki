@@ -25,7 +25,7 @@ render() {
     );
 }
 ```
-The redux 
+The Redux method keeps a track of the components that are being loaded in the API call and then they are also in a global state, thanks to the redux properties.
 ```javascript
 const mapStateToProps = (state) => {
     return {
