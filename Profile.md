@@ -37,18 +37,18 @@ handleChangeReturned();
 ```
 
 loadReservations returns a react-bootstrap table format that has three columns per row as:
-* date
-* componentID
-* quantity
+* **date**
+* **componentID**
+* **quantity**
 
 ```javascript
 loadReservations();
 ```
 
 On the other hand, loadReturnedComponentsTable returns also a react-bootstrap style table, having as the previous one three columns per row:
-* dateReturned
-* componentID
-* quantity
+* **dateReturned**
+* **componentID**
+* **quantity**
 
 ```javascript
 loadReturnedComponentsTable();
@@ -70,7 +70,7 @@ return (
     </div>
 );
 ``` 
-Redux method to keep a track of the cart modal content, since there can be done any reservation of the selection cart modal inside the profile page.
+**Redux** method to keep a track of the cart modal content, since there can be done any reservation of the selection cart modal inside the profile page.
 ```javascript
 const mapStateToProps = (state) => {
     return {
