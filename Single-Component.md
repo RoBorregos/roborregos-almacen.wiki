@@ -33,4 +33,4 @@ handleClose() {
 }
 ```
 
-There is a modal inside the render of this react component, the documentation of SingleComponentModa is here: [Single Component Modal](https://github.com/RoBorregos/roborregos-almacen/wiki/Single-Component-Modal)
+There is a modal inside the render of this react component, the documentation of SingleComponentModal is here: [Single Component Modal](https://github.com/RoBorregos/roborregos-almacen/wiki/Single-Component-Modal)
