@@ -12,8 +12,8 @@ async componentDidMount(){
 
 The render calls two children components Header and Warehouse components.
 
-* Documentation for WarehouseHeader is here: 
-* Documentation for WarehouseComponents is here: 
+* Documentation for WarehouseHeader is here: [Warehouse Header](https://github.com/RoBorregos/roborregos-almacen/wiki/Warehouse-Header)
+* Documentation for WarehouseComponents is here: [Warehouse Components](https://github.com/RoBorregos/roborregos-almacen/wiki/Warehouse-Components)
 
 ```javascript
 render() {
