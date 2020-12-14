@@ -13,7 +13,7 @@ tryRequire(img_path) {
   }
 }
 ```
-The **componentDidMount** is a react component life cycle method that does a task when the component is mount into the DOM. In this case we set componentKey, component, and section.
+The **componentDidMount** is a react component life cycle method that does a task when the component has been mounted into the DOM. In this case we set componentKey, component, and section.
 ```javascript
 componentDidMount() {
   this.componentKey = this.props.componentKey;
