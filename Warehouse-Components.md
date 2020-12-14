@@ -29,6 +29,7 @@ The **getOptions** method returns the selection filter that is in the first row 
 getOptions();
 ```
 The **resolveFilter** method returns the singleComponent(s) that are inside a specific category of component (section), by default the 'All' category just get all the components.
+
 Documentation for singleComponent is here: [Single Component](https://github.com/RoBorregos/roborregos-almacen/wiki/Single-Component)
 ```javascript
 resolveFilter(section);
