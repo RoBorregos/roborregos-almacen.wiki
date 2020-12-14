@@ -81,3 +81,5 @@ const mapStateToProps = (state) => {
 export default connect(mapStateToProps, null)(Profile);
 ```
 
+Profile react component has a children component that acts as a returning component modal.
+Its documentation it is here: [Returning component](https://github.com/RoBorregos/roborregos-almacen/wiki/Returning-modal)
