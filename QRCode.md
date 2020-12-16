@@ -21,6 +21,7 @@ OpenCV is one of the more used computer vision packages for python. We selected 
 We have to select the input image as a video capture
 
 `videoCapturer = cv2.VideoCapture(0)`
+
 Create a QRDetector object
 
 `QRdetector = cv2.QRCodeDetector()`
