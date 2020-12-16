@@ -2,11 +2,13 @@
 The selected package was [qrcode](https://www.npmjs.com/package/qrcode) for NPM because is one of the most used QRcode generators and has a very good documentation.
 ## Javascript class
 For the QrCode there is an important assignment that is the following
-` componentDidMount() {
+` 
+componentDidMount() {
         QRCode.toCanvas(document.getElementById('canvas'), this.idQR, function (error) {
             if (error) console.error(error);
         });
-    }`
+    }
+`
 It shows in the current canvas the selected idQR that is constructed by class.
 
 # Python Script
